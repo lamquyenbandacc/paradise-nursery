@@ -1,7 +1,7 @@
 import { HashRouter, Routes, Route, Link } from 'react-router-dom'
 
 import AboutUs from './components/AboutUs.jsx'
-import ProductList from './components/ProductList.jsx'
+import ProductList, { Navbar } from './components/ProductList.jsx'
 import CartItem from './components/CartItem.jsx'
 
 function LandingPage() {
