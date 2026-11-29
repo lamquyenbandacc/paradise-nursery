@@ -1,6 +1,6 @@
 import { useDispatch, useSelector } from 'react-redux'
 import { addItem } from '../redux/CartSlice.jsx'
-import { NavLink, Link } from 'react-router-dom'
+import Navbar from './Navbar.jsx'
 
 
 function PlantCard({ plant }) {
@@ -93,5 +93,6 @@ export function Navbar() {
     </header>
   )
 }
+
 
 

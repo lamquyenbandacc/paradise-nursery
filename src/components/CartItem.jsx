@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useDispatch, useSelector } from 'react-redux'
 import { updateQuantity, removeItem } from '../redux/CartSlice.jsx'
-import { Navbar } from './ProductList.jsx'
+import Navbar from './Navbar.jsx'
 
 const money = (amount) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(amount)
 
@@ -10,8 +10,8 @@ export function CartRow({ item }) {
   const dispatch = useDispatch()
   return (
     <article className="cart-item" aria-label={item.name}>
-      <img src={item.image} alt={`${item.name} houseplant`} width="100" height="100" />
-      <div className="cart-item__details"><h2>{item.name}</h2><p>{item.category}</p><strong>{money(item.price)} each</strong></div>
+      <img className="cart-item__image" src={item.image} alt={`${item.name} houseplant`} width="100" height="100" />
+      <div className="cart-item__details"><h2 className="cart-item__name">{item.name}</h2><p>{item.category}</p><strong className="cart-item__unit-price">{money(item.price)} each</strong></div>
       <div className="quantity" aria-label={`Quantity for ${item.name}`}>
         <button onClick={() => dispatch(updateQuantity({ id: item.id, quantity: item.quantity - 1 }))} aria-label={`Decrease ${item.name}`}>−</button>
         <span aria-live="polite">{item.quantity}</span>
@@ -40,4 +40,5 @@ export default function CartItem() {
     </> : <div className="empty-cart"><p>Your cart is empty.</p><Link className="button button--primary" to="/plants">Continue Shopping</Link></div>}
   </main></>
 }
+
 
