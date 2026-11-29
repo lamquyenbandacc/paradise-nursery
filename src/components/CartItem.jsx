@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useDispatch, useSelector } from 'react-redux'
-import { decreaseQuantity, increaseQuantity, removeFromCart } from '../redux/CartSlice.jsx'
+import { updateQuantity, removeItem } from '../redux/CartSlice.jsx'
 import { Navbar } from './ProductList.jsx'
 
 const money = (amount) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(amount)
@@ -13,12 +13,12 @@ export function CartRow({ item }) {
       <img src={item.image} alt={`${item.name} houseplant`} width="100" height="100" />
       <div className="cart-item__details"><h2>{item.name}</h2><p>{item.category}</p><strong>{money(item.price)} each</strong></div>
       <div className="quantity" aria-label={`Quantity for ${item.name}`}>
-        <button onClick={() => dispatch(decreaseQuantity(item.id))} aria-label={`Decrease ${item.name}`}>−</button>
+        <button onClick={() => dispatch(updateQuantity({ id: item.id, quantity: item.quantity - 1 }))} aria-label={`Decrease ${item.name}`}>−</button>
         <span aria-live="polite">{item.quantity}</span>
-        <button onClick={() => dispatch(increaseQuantity(item.id))} aria-label={`Increase ${item.name}`}>+</button>
+        <button onClick={() => dispatch(updateQuantity({ id: item.id, quantity: item.quantity + 1 }))} aria-label={`Increase ${item.name}`}>+</button>
       </div>
       <strong className="cart-item__total" aria-label={`${item.name} total`}>{money(item.price * item.quantity)}</strong>
-      <button className="remove-button" aria-label={`Delete ${item.name}`} onClick={() => dispatch(removeFromCart(item.id))}>Delete</button>
+      <button className="remove-button" aria-label={`Delete ${item.name}`} onClick={() => dispatch(removeItem(item.id))}>Delete</button>
     </article>
   )
 }

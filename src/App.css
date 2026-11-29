@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap');
 
-:root { --ink:#143d2a; --ink-soft:#4f695b; --paper:#f4f1e8; --surface:#fffdf8; --line:#d9dfd4; --leaf:#87a878; --leaf-dark:#426b48; --terracotta:#c76e4e; --yellow:#f3ca77; --shadow:0 20px 50px rgba(20,61,42,.10); }
+:root { --ink:#143d2a; --ink-soft:#4f695b; --paper:#f4f1e8; --surface:#fffdf8; --line:#d9dfd4; --leaf:#87a878; --leaf-dark:#426b48; --terracotta:#9e4e33; --yellow:#f3ca77; --shadow:0 20px 50px rgba(20,61,42,.10); }
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; }
 body { margin:0; color:var(--ink); background:var(--paper); font-family:'DM Sans',sans-serif; line-height:1.5; }
@@ -66,3 +66,4 @@ button:active,.button:active { transform:translateY(1px); }
 @media (max-width:800px) { .hero__visual { min-height:450px; } }
 @media (max-width:520px) { .hero__visual { min-height:380px; } .nav-links { gap:12px; font-size:14px; } .brand { font-size:12px; } .cart-link svg { display:none; } }
 @media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+

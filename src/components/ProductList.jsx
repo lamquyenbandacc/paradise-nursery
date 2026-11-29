@@ -1,5 +1,5 @@
 import { useDispatch, useSelector } from 'react-redux'
-import { addToCart } from '../redux/CartSlice.jsx'
+import { addItem } from '../redux/CartSlice.jsx'
 import { NavLink, Link } from 'react-router-dom'
 
 
@@ -11,7 +11,7 @@ function PlantCard({ plant }) {
       <div className="plant-card__image-wrap"><img src={plant.image} alt={`${plant.name} houseplant`} loading="lazy" width="640" height="640" /></div>
       <div className="plant-card__body">
         <div><h3>{plant.name}</h3><p>{plant.detail}</p></div>
-        <div className="plant-card__footer"><strong>${plant.price}</strong><button disabled={inCart} onClick={() => dispatch(addToCart(plant))}>{inCart ? 'Added' : 'Add to Cart'}</button></div>
+        <div className="plant-card__footer"><strong>${plant.price}</strong><button disabled={inCart} onClick={() => dispatch(addItem(plant))}>{inCart ? 'Added' : 'Add to Cart'}</button></div>
       </div>
     </article>
   )
