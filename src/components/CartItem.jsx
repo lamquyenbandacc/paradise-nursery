@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useDispatch, useSelector } from 'react-redux'
 import { decreaseQuantity, increaseQuantity, removeFromCart } from '../redux/CartSlice.jsx'
-import Navbar from './Navbar.jsx'
+import { Navbar } from './ProductList.jsx'
 
 const money = (amount) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(amount)
 
@@ -40,3 +40,4 @@ export default function CartItem() {
     </> : <div className="empty-cart"><p>Your cart is empty.</p><Link className="button button--primary" to="/plants">Continue Shopping</Link></div>}
   </main></>
 }
+

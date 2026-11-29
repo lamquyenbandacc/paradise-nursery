@@ -46,5 +46,65 @@
     "title": "Goeppertia orbifolia",
     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Calathea_orbifolia_2.jpg/1920px-Calathea_orbifolia_2.jpg",
     "page": "https://en.wikipedia.org/wiki/Goeppertia_orbifolia"
+  },
+  {
+    "id": "zz-05",
+    "title": "Chamaedorea elegans",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/Chamaedorea_elegans_Mart.JPG",
+    "page": "https://en.wikipedia.org/wiki/Chamaedorea_elegans"
+  },
+  {
+    "id": "br-02",
+    "title": "Strelitzia nicolai",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Strelitzia_nicolai_3.jpg",
+    "page": "https://en.wikipedia.org/wiki/Strelitzia_nicolai"
+  },
+  {
+    "id": "br-05",
+    "title": "Alocasia sanderiana",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Alocasia_sanderiana_or_Kris_Plant.jpg",
+    "page": "https://en.wikipedia.org/wiki/Alocasia_sanderiana"
+  },
+  {
+    "id": "br-06",
+    "title": "Monstera deliciosa",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Monstera_deliciosa2.jpg",
+    "page": "https://en.wikipedia.org/wiki/Monstera_deliciosa"
+  },
+  {
+    "id": "tr-01",
+    "title": "Ceropegia woodii",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/55/Ceropegia_linearis_subsp_woodii.jpg",
+    "page": "https://en.wikipedia.org/wiki/Ceropegia_woodii"
+  },
+  {
+    "id": "tr-02",
+    "title": "Epipremnum aureum",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/62/Money_Plant_%28Epipremnum_aureum%29_4.jpg",
+    "page": "https://en.wikipedia.org/wiki/Epipremnum_aureum"
+  },
+  {
+    "id": "tr-03",
+    "title": "Curio rowleyanus",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Senecio_rowleyanus_leaves.jpg",
+    "page": "https://en.wikipedia.org/wiki/Curio_rowleyanus"
+  },
+  {
+    "id": "tr-04",
+    "title": "Nephrolepis exaltata",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/3/30/Boston_Fern_%282873392811%29.png",
+    "page": "https://en.wikipedia.org/wiki/Nephrolepis_exaltata"
+  },
+  {
+    "id": "tr-05",
+    "title": "Hoya carnosa",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/NKN-2007-06-13_114250_Hoya_Carnosa_%28Yvan_Leduc_author_for_Wikipedia%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Hoya_carnosa"
+  },
+  {
+    "id": "tr-06",
+    "title": "Dischidia ruscifolia",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E7%99%BE%E8%90%AC%E5%BF%83_Dischidia_ruscifolia_-%E9%A6%99%E6%B8%AF%E5%8B%95%E6%A4%8D%E7%89%A9%E5%85%AC%E5%9C%92_Hong_Kong_Botanical_Garden-_%289240152650%29.jpg",
+    "page": "https://en.wikipedia.org/wiki/Dischidia_ruscifolia"
   }
 ]
